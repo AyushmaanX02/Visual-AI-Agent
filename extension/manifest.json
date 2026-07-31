@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Visual AI Agent",
+  "version": "1.0.0",
+  "description": "Permission-based browser activity monitor with screenshot capture and AI summaries.",
+  "permissions": ["tabs", "activeTab", "storage", "scripting", "alarms"],
+  "host_permissions": ["http://localhost:5000/*", "<all_urls>"],
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icon16.png",
+      "48": "assets/icon48.png",
+      "128": "assets/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icon16.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

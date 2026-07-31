@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Visual AI Agent</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Visual AI Agent</h1>
+
+    <div class="status-row">
+      <span>Status:</span>
+      <span id="status" class="status-off">OFF</span>
+    </div>
+
+    <button id="enableBtn" class="btn btn-enable">Enable Monitoring</button>
+    <button id="disableBtn" class="btn btn-disable">Disable Monitoring</button>
+
+    <div class="footer">
+      <span id="captureInfo">Captures every 5s while enabled</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
